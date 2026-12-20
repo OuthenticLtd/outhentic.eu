@@ -147,7 +147,7 @@
   // keyframes (ot*) live in ose-styles.css. Reduced motion freezes every
   // loop on its t = 0 frame, exactly like rememberAnimationsEnabled() = false.
   var oseTileArt = (function () {
-    var W = 156, H = 96;
+    var W = 156, H = 96, scoresSeq = 0;
     var SINE = 'cubic-bezier(0.37,0,0.63,1)';      // half-sine ease (sin-modulated loops)
     var FOSI = 'cubic-bezier(0.4,0,0.2,1)';        // Compose FastOutSlowInEasing
     function f(v) { var s = (+v).toFixed(2).replace(/\.?0+$/, ''); return s === '-0' || s === '' ? '0' : s; }
@@ -223,6 +223,36 @@
           rect(-pw * 1.7, mid - ph / 2, pw * 3.4, ph, pw * 1.7, 'fill="currentColor" opacity=".32"') +
           rect(-pw / 2, mid - ph / 2, pw, ph, pw / 2, 'fill="currentColor"') + '</g>';
       },
+      // ScoresWide (MainScreenScoresArt.kt, "04 Systems, heads only"):
+      // systems of tilted oval heads step up past a static reading band.
+      // Band .10; dim layer rails .20 / heads .45; bright layer (clipped
+      // to the band) rails .60 / heads 1; spine .85; vertical edge fade
+      // 0 / 10 % / 78 % / 100 %. 8 s loop (otSc).
+      scores: function () {
+        var uid = 'sc' + (++scoresSeq);
+        var PA = [22,1,40,2.5,58,2,80,.5,100,1.5,124,3,146,2], PB = [24,3,46,2,66,1,90,1.5,110,2.5,132,2,150,.5];
+        function systems(rail, head) {
+          var o = '';
+          for (var k = 0; k <= 4; k++) {
+            var top = 28 + 40 * k - 12;
+            o += rect(0, top - 1, 2.18, 26, 1.09, 'fill="currentColor" opacity=".85"');
+            for (var r = 0; r < 5; r++) o += '<line x1="9" y1="' + f(top + 6 * r) + '" x2="155" y2="' + f(top + 6 * r) + '" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="' + rail + '"/>';
+            var p = k % 2 === 0 ? PA : PB;
+            for (var i = 0; i < p.length; i += 2) {
+              var cx = p[i], cy = top + p[i + 1] * 6;
+              o += '<ellipse cx="' + f(cx) + '" cy="' + f(cy) + '" rx="4" ry="2.85" transform="rotate(-22 ' + f(cx) + ' ' + f(cy) + ')" fill="currentColor" opacity="' + head + '"/>';
+            }
+          }
+          return o;
+        }
+        var an = 'style="animation:otSc 8s linear infinite"';
+        return '<defs><linearGradient id="' + uid + 'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".10" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>' +
+          '<mask id="' + uid + 'm" maskUnits="userSpaceOnUse" x="-4" y="0" width="164" height="96"><rect x="-4" y="0" width="164" height="96" fill="url(#' + uid + 'g)"/></mask>' +
+          '<clipPath id="' + uid + 'c"><rect x="-2" y="10" width="160" height="36" rx="8"/></clipPath></defs>' +
+          '<g mask="url(#' + uid + 'm)">' + rect(0, 10, 156, 36, 8, 'fill="currentColor" opacity=".10"') +
+          '<g ' + an + '>' + systems('.20', '.45') + '</g>' +
+          '<g clip-path="url(#' + uid + 'c)"><g ' + an + '>' + systems('.60', '1') + '</g></g></g>';
+      },
       // MetronomeWide: 4 pillars, slot 32 %; idle h .50 @ .42, active
       // .70 -> .58 @ .62; 6 s linear loop, one beat per 1.5 s.
       metronome: function () {
@@ -287,13 +317,16 @@
       'play': 'mc--play',
       'audio': 'mc--audio',
       'midi': 'mc--midi',
+      'scores': 'mc--scores',
       'practice': 'mc--practice',
       'metronome': 'mc--metronome',
       'tuner': 'mc--tuner',
       'signal-generator': 'mc--signalgen',
       'meters': 'mc--meters'
     };
-    gridHost.innerHTML = C.modules.map(function (m, i) {
+    // The home grid shows the eight home tiles (MIDI's tile is Scores by default in 1.5;
+    // modules with homeTile:false are listed in the manual only).
+    gridHost.innerHTML = C.modules.filter(function (m) { return m.homeTile !== false; }).map(function (m, i) {
       var emph = m.id === 'play' ? ' is-emphasized' : '';
       var cls  = classMap[m.id] || '';
       var href = fixHref('modules/' + m.id + '.html');
@@ -348,7 +381,7 @@
   if (faqHost && Array.isArray(C.faq)) {
     faqHost.innerHTML = C.faq.map(function (f) {
       return (
-        '<details class="hub-card" style="margin-bottom:12px;padding:18px 22px;">' +
+        '<details class="hub-card"' + (f.id ? ' id="' + f.id + '"' : '') + ' style="margin-bottom:12px;padding:18px 22px;">' +
         '<summary style="cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;">' +
         '<span>' + f.q + '</span>' +
         '<span style="color:var(--accent-orange);font-size:1.4rem;line-height:1;">+</span>' +
@@ -357,6 +390,12 @@
         '</details>'
       );
     }).join('');
+    // A link to #faq-... opens that answer.
+    var openHash = function () {
+      var t = location.hash && document.getElementById(location.hash.slice(1));
+      if (t && t.tagName === 'DETAILS') { t.open = true; t.scrollIntoView(); }
+    };
+    openHash(); window.addEventListener('hashchange', openHash);
   }
 
   // -------- meta tags / title --------

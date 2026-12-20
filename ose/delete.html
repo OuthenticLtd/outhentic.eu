@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Data deletion - OSE</title>
-<meta name="description" content="How to request deletion of your OSE (Outhentic Sound Engine) data. Email ose@outhentic.eu with the subject 'Delete my data' and we delete your device's trial record." />
+<meta name="description" content="How to delete your OSE (Outhentic Sound Engine) data: on-device content, cloud backup copies in your own Drive or OneDrive, and the trial record we hold. Email ose@outhentic.eu with the subject 'Delete my data'." />
 <meta name="theme-color" content="#050507" />
 <meta name="robots" content="index,follow" />
 <link rel="canonical" href="https://outhentic.eu/ose/delete.html" />
@@ -27,17 +27,23 @@
   <div class="wrap">
     <div class="reveal content" style="max-width: 760px;">
       <h1>Request data deletion - OSE (Outhentic Sound Engine)</h1>
-      <p>OSE is an on-device music app by Outhentic Ltd. The only data held off your device is a one-way hashed device identifier, stored solely to prevent the same device from repeatedly claiming the free 3-day Pro trial. No account, name, email, or other personal data is collected. There are two kinds of data you can delete, and a different step for each.</p>
+      <p>OSE is an on-device music app by Outhentic Ltd. There is no account, and we do not collect your name, email address or location. The only record we hold about your device is a one-way hashed device identifier, used solely to stop the same device from claiming the free 3-day Pro trial again. Here is how to delete each kind of data.</p>
 
-      <h2>1. On-device content (your recordings, instruments, MIDI, presets, settings)</h2>
-      <p>All of your content lives only on your device. To remove it, <strong>uninstall the app</strong>, or <strong>clear its data</strong> - on Android via Settings &rarr; Apps &rarr; OSE &rarr; Storage &rarr; Clear data; on iOS, deleting the app removes its data. This deletes everything the app stored on your device. We never receive this content, so there is nothing for us to delete on our side.</p>
+      <h2>1. On-device content (your recordings, scores, MIDI, presets, settings)</h2>
+      <p>Your content lives on your device. To remove it, <strong>uninstall the app</strong> or <strong>clear its data</strong> - on Android via Settings &rarr; Apps &rarr; OSE &rarr; Storage &rarr; Clear data; on iPhone and iPad, deleting the app removes its data. We never receive this content, so there is nothing for us to delete on our side.</p>
 
-      <h2>2. The trial-prevention hash held by us</h2>
-      <p>To delete the one-way hashed device identifier we hold, email <a href="mailto:ose@outhentic.eu?subject=Delete%20my%20data" style="color: var(--accent-orange); text-decoration: underline;">ose@outhentic.eu</a> with the subject <strong>"Delete my data"</strong>. We will remove the Firebase record <strong>within 30 days</strong>, <strong>free of charge</strong>. Because the value we store is an anonymous one-way hash not linked to any name, email, or account, emailing us is enough for us to clear it on request.</p>
+      <h2>2. Cloud backup copies (only if you turned on cloud sync)</h2>
+      <p>Cloud backup copies your files to <strong>your own</strong> Google Drive (<code>My Drive &rsaquo; OSE</code>) or OneDrive (<code>Apps &rsaquo; OSE</code>). We never receive them. To delete them, delete that <code>OSE</code> folder in your Drive or OneDrive. To stop syncing, tap <strong>Disconnect</strong> in Settings &rarr; Cloud sync, and if you like, remove OSE's access in your Google account (myaccount.google.com/permissions) or Microsoft account (account.live.com/consent/Manage).</p>
+
+      <h2>3. The trial-prevention hash held by us</h2>
+      <p>To delete the one-way hashed device identifier we hold, email <a href="mailto:ose@outhentic.eu?subject=Delete%20my%20data" style="color: var(--accent-orange); text-decoration: underline;">ose@outhentic.eu</a> with the subject <strong>"Delete my data"</strong>. We will remove the Firebase record <strong>within 30 days</strong>, <strong>free of charge</strong>. Because the value we store is an anonymous one-way hash not linked to any name, email or account, emailing us is enough for us to clear it on request.</p>
 
       <p><a class="btn btn--accent" href="mailto:ose@outhentic.eu?subject=Delete%20my%20data">Email ose@outhentic.eu to delete my data</a></p>
 
-      <p><strong>Please note:</strong> deleting the hash makes that device eligible for the free Pro trial again.</p>
+      <h2>4. Ad measurement and notifications</h2>
+      <p><strong>Ad measurement:</strong> switch it off in Settings &rarr; Privacy policy &rarr; Ad measurement (Meta &amp; Google), and nothing more is shared. Events already shared are held by Meta and Google as independent controllers; you can manage or delete them in your Meta and Google ad settings. <strong>Announcements:</strong> the Firebase installation ID used for notifications and in-app messages is reset when you uninstall the app, and unused IDs expire; switch notifications off in your device's settings at any time.</p>
+
+      <p><strong>Please note:</strong> deleting the trial hash (section 3) makes that device eligible for the free Pro trial again.</p>
     </div>
 
     <hr class="divider"/>

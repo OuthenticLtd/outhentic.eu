@@ -336,7 +336,7 @@ a.hub-card { display: block; color: inherit; }
   gap: 16px;
   padding: 16px;
   border-radius: 20px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='42' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1.5 0 0 0 -.12 1.5 0 0 0 -.12 1.5 0 0 0 -.12 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E"), linear-gradient(90deg, rgba(201,169,110,.05) 0%, rgba(224,90,107,.05) 14.29%, rgba(177,139,255,.05) 28.57%, rgba(93,202,165,.05) 42.86%, rgba(80,200,120,.05) 57.14%, rgba(133,183,235,.05) 71.43%, rgba(79,209,197,.05) 85.71%, rgba(243,139,160,.05) 100%), #0A0A0C;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='42' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1.5 0 0 0 -.12 1.5 0 0 0 -.12 1.5 0 0 0 -.12 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E"), linear-gradient(90deg, rgba(201,169,110,.05) 0%, rgba(224,90,107,.05) 14.29%, rgba(232,200,114,.05) 28.57%, rgba(93,202,165,.05) 42.86%, rgba(80,200,120,.05) 57.14%, rgba(133,183,235,.05) 71.43%, rgba(79,209,197,.05) 85.71%, rgba(243,139,160,.05) 100%), #0A0A0C;
   background-size: 256px 256px, auto, auto;
   box-shadow: 0 0 0 1px rgba(255,255,255,0.05);
 }
@@ -380,6 +380,7 @@ a.hub-card { display: block; color: inherit; }
 .module-card.mc--play       { --acc: var(--c-play); }
 .module-card.mc--audio      { --acc: var(--c-audio); }
 .module-card.mc--midi       { --acc: var(--c-midi); }
+.module-card.mc--scores     { --acc: var(--c-scores); }
 .module-card.mc--practice   { --acc: var(--c-practice); }
 .module-card.mc--metronome  { --acc: var(--c-metronome); }
 .module-card.mc--tuner      { --acc: var(--c-tuner); }
@@ -1706,6 +1707,7 @@ a.hub-card { display: block; color: inherit; }
   --c-play:        #C9A96E;   /* default instrument (Outhentic Synth): Champagne, InstrumentHubSkin.kt */
   --c-audio:       #E05A6B;   /* muted red */
   --c-midi:        #B18BFF;   /* lavender */
+  --c-scores:      #E8C872;   /* honey - Scores takes MIDI's home slot in 1.5 */
   --c-practice:    #5DCAA5;   /* mint */
   --c-metronome:   #50C878;   /* green - matches the app's real metronome accent */
   --c-tuner:       #85B7EB;   /* sky blue */
@@ -1890,6 +1892,8 @@ a.hub-card { display: block; color: inherit; }
    ping-pong +-3 %, Signal Gen 13 s linear phase, Meters 9 s height
    96-104 % (0.18 stagger). Geometry vars are set per element.
    ========================================================= */
+/* ScoresWide (MainScreenScoresArt.kt): 8 s loop, hold 2.8 s, step one system (40) in 0.96 s on FastOutSlowIn, hold, step again, restart at -80 (draws exactly like 0). */
+@keyframes otSc{0%{transform:translateY(0)}35%{transform:translateY(0);animation-timing-function:cubic-bezier(0.4,0,0.2,1)}47%{transform:translateY(-40px)}85%{transform:translateY(-40px);animation-timing-function:cubic-bezier(0.4,0,0.2,1)}97%{transform:translateY(-80px)}100%{transform:translateY(-80px)}}
 @keyframes otTileIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 @keyframes otGeo{from{height:var(--h0);y:var(--y0)}to{height:var(--h1);y:var(--y1)}}
 @keyframes otOp{from{opacity:var(--o0)}to{opacity:var(--o1)}}
@@ -2944,6 +2948,7 @@ a.hub-card { display: block; color: inherit; }
 .tut-mod.mc--play       { --tut-accent: var(--c-play); }
 .tut-mod.mc--audio      { --tut-accent: var(--c-audio); }
 .tut-mod.mc--midi       { --tut-accent: var(--c-midi); }
+.tut-mod.mc--scores     { --tut-accent: var(--c-scores); }
 .tut-mod.mc--practice   { --tut-accent: var(--c-practice); }
 .tut-mod.mc--metronome  { --tut-accent: var(--c-metronome); }
 .tut-mod.mc--tuner      { --tut-accent: var(--c-tuner); }
@@ -3080,6 +3085,7 @@ a.hub-card { display: block; color: inherit; }
 .shot-frame img { width: 100%; height: auto; display: block; }
 .shot-frame--square { max-width: 520px; margin: 0 auto; }
 .shot-frame--tablet { max-width: 380px; margin: 0 auto; }
+.shot-frame--phone { max-width: 300px; margin: 0 auto; border-radius: 34px; border-width: 6px; }
 
 /* Text + screenshot rows */
 .feature-row { align-items: center; gap: clamp(28px, 5vw, 64px); }

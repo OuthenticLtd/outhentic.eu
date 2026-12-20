@@ -4,7 +4,7 @@
   <!-- Home: highest priority. Linked from every page. -->
   <url>
     <loc>https://outhentic.eu/ose/</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <image:image>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://outhentic.eu/ose/modules/midi.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -68,34 +68,40 @@
     <priority>0.80</priority>
   </url>
 
-  <!-- Outhentic Scores (desktop companion app). -->
+  <!-- Scores: the sheet-music module (manual page) and its overview page. -->
+  <url>
+    <loc>https://outhentic.eu/ose/modules/scores.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://outhentic.eu/ose/scores.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.90</priority>
     <image:image>
-      <image:loc>https://outhentic.eu/ose/assets/img/scores/library-desktop.webp</image:loc>
-      <image:title>Outhentic Scores library</image:title>
+      <image:loc>https://outhentic.eu/ose/assets/img/scores/library-phone.webp</image:loc>
+      <image:title>Scores library in OSE</image:title>
     </image:image>
   </url>
 
   <!-- Documentation hubs. -->
   <url>
     <loc>https://outhentic.eu/ose/manual.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://outhentic.eu/ose/tutorials.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://outhentic.eu/ose/help.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -103,7 +109,7 @@
   <!-- Legal. Indexed but low priority. -->
   <url>
     <loc>https://outhentic.eu/ose/privacy.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
@@ -133,7 +139,7 @@
   </url>
   <url>
     <loc>https://outhentic.eu/ose/delete.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>

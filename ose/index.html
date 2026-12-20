@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Outhentic Sound Engine - Music Tools for iPhone &amp; Android</title>
-<meta name="description" content="Outhentic Sound Engine is a real C++ synth, recorder, MIDI piano roll, tuner and metronome in one app for people who play, on iPhone &amp; Android. Pro music tools that travel with you and complement your desktop DAW. Not a toy." />
+<meta name="description" content="Outhentic Sound Engine is a real C++ synth, recorder, sheet-music reader, MIDI piano roll, tuner and metronome in one app for people who play, on iPhone, iPad &amp; Android. Pro music tools that travel with you and complement your desktop DAW. Not a toy." />
 <meta name="theme-color" content="#050507" />
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
 <meta name="author" content="Outhentic Ltd." />
@@ -77,9 +77,9 @@
       "@id": "https://outhentic.eu/ose/#app",
       "name": "Outhentic Sound Engine",
       "alternateName": "OSE",
-      "operatingSystem": "Android, iOS",
+      "operatingSystem": "Android, iOS, iPadOS",
       "applicationCategory": "MultimediaApplication",
-      "description": "An iPhone & Android instrument and toolkit for people who play: synth, recorder, MIDI piano roll, practice, metronome, tuner, signal generator and meters. Designed to travel with the player and complement the desktop DAW you already use.",
+      "description": "An iPhone, iPad & Android instrument and toolkit for people who play: synth, recorder, sheet-music reader with setlists and annotation, MIDI piano roll, practice, metronome, tuner, signal generator and meters. Designed to travel with the player and complement the desktop DAW you already use.",
       "url": "https://outhentic.eu/ose/",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.outhentic.ose",
       "installUrl": "https://play.google.com/store/apps/details?id=com.outhentic.ose",
@@ -90,7 +90,7 @@
       "datePublished": "2026-06-25",
       "image": "https://outhentic.eu/ose/assets/img/ose-og.png",
       "publisher": { "@id": "https://outhentic.eu/ose/#organization" },
-      "softwareVersion": "1.2",
+      "softwareVersion": "1.5",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -171,7 +171,7 @@
   <div class="wrap">
     <div class="hero-grid">
       <div class="reveal">
-        <span class="eyebrow eyebrow--grad" data-ose="hero.eyebrow">Outhentic Sound Engine · iPhone &amp; Android</span>
+        <span class="eyebrow eyebrow--grad" data-ose="hero.eyebrow">Outhentic Sound Engine · iPhone, iPad &amp; Android</span>
         <h1>
           <span data-ose="hero.title_a">Not a toy.</span>
           <span class="grad-word" data-ose="hero.title_b">Music tools that work.</span>
@@ -200,8 +200,8 @@
         </div>
       </div>
 
-      <!-- Phone-frame mockup - the real OSE home screen (MainScreen.kt): top strip,
-           then the 8 MainScreenCardSlot tiles in portrait reading order. Tile art is
+      <!-- Phone-frame mockup - the real OSE home screen (MainScreen.kt): top strip
+           (full screen, settings, TRY PRO FREE), then the 8 home tiles in portrait reading order. Tile art is
            filled by ose-renderer.js (oseTileArt), the same source as the grid below. -->
       <div class="reveal">
         <div class="phone-frame phone-frame--home" data-interactive aria-hidden="true">
@@ -215,14 +215,15 @@
               <circle cx="14" cy="14" r="13" fill="none" stroke="url(#ringGrad)" stroke-width="2"/><circle cx="14" cy="14" r="10" fill="#000"/>
               <g class="anim-glowo-wave"><path d="M 6.25,14 L 8.19,14 L 9.35,11.68 L 10.51,16.33 L 11.68,10.13 L 12.84,17.88 L 14,8.58 L 15.16,19.43 L 16.32,10.13 L 17.49,16.33 L 18.65,11.68 L 19.81,14 L 21.75,14" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
               <text x="38" y="20" fill="#ECECEE" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">OSE</text>
-              <g transform="translate(280,6)" fill="#ECECEE" fill-opacity="0.78"><path fill-rule="evenodd" d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.24.24.42.49.42h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></g>
-              <rect x="316" y="6" width="32" height="18" rx="9" fill="none" stroke="#FF8A3A" stroke-width="1"/><text x="332" y="19" fill="#FF8A3A" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" text-anchor="middle">PRO</text>
+              <g transform="translate(152,6)" fill="#ECECEE" fill-opacity="0.78"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></g>
+              <g transform="translate(192,6)" fill="#ECECEE" fill-opacity="0.78"><path fill-rule="evenodd" d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.24.24.42.49.42h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></g>
+              <rect x="234" y="4" width="110" height="22" rx="11" fill="none" stroke="#FF8A3A" stroke-width="1"/><text x="289" y="19" fill="#FF8A3A" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.2" text-anchor="middle">TRY PRO FREE</text>
             </g>
 
-            <!-- TILES: Play · Audio / MIDI · Practice / Metronome · Tuner / Signal Gen · Meters -->
+            <!-- TILES: Play · Audio / Scores · Practice / Metronome · Tuner / Signal Gen · Meters (1.5: Scores holds MIDI's slot by default) -->
             <a href="modules/play.html" class="mk-press"><g class="ot-in" style="--i:0"><defs><linearGradient id="otw-play" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9A96E" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0.04"/></linearGradient></defs><rect x="16.25" y="88.25" width="165.5" height="158.5" rx="8" fill="url(#otw-play)" stroke="#C9A96E" stroke-opacity="0.42" stroke-width=".5"/><rect x="16" y="98" width="2" height="139" rx="1" fill="#C9A96E" fill-opacity=".55"/><text x="30" y="111.5" class="ot-tt">PLAY</text><text x="30" y="127" class="ot-td">Outhentic Synth</text><svg class="ot-art" x="30" y="140" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#C9A96E" data-ose-tile-art="play"></svg></g></a>
             <a href="modules/audio.html" class="mk-press"><g class="ot-in" style="--i:1"><defs><linearGradient id="otw-audio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E05A6B" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.02"/></linearGradient></defs><rect x="198.25" y="88.25" width="165.5" height="158.5" rx="8" fill="url(#otw-audio)" stroke="#E05A6B" stroke-opacity="0.26" stroke-width=".5"/><rect x="198" y="98" width="2" height="139" rx="1" fill="#E05A6B" fill-opacity=".55"/><text x="212" y="111.5" class="ot-tt">AUDIO</text><text x="212" y="127" class="ot-td">record · takes</text><svg class="ot-art" x="212" y="140" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#E05A6B" data-ose-tile-art="audio"></svg></g></a>
-            <a href="modules/midi.html" class="mk-press"><g class="ot-in" style="--i:2"><defs><linearGradient id="otw-midi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B18BFF" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.02"/></linearGradient></defs><rect x="16.25" y="263.25" width="165.5" height="158.5" rx="8" fill="url(#otw-midi)" stroke="#B18BFF" stroke-opacity="0.26" stroke-width=".5"/><rect x="16" y="273" width="2" height="139" rx="1" fill="#B18BFF" fill-opacity=".55"/><text x="30" y="286.5" class="ot-tt">MIDI</text><text x="30" y="302" class="ot-td">piano roll, takes</text><svg class="ot-art" x="30" y="315" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#B18BFF" data-ose-tile-art="midi"></svg></g></a>
+            <a href="modules/scores.html" class="mk-press"><g class="ot-in" style="--i:2"><defs><linearGradient id="otw-scores" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8C872" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.02"/></linearGradient></defs><rect x="16.25" y="263.25" width="165.5" height="158.5" rx="8" fill="url(#otw-scores)" stroke="#E8C872" stroke-opacity="0.26" stroke-width=".5"/><rect x="16" y="273" width="2" height="139" rx="1" fill="#E8C872" fill-opacity=".55"/><text x="30" y="286.5" class="ot-tt">SCORES</text><text x="30" y="302" class="ot-td">library · setlists</text><svg class="ot-art" x="30" y="315" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#E8C872" data-ose-tile-art="scores"></svg></g></a>
             <a href="modules/practice.html" class="mk-press"><g class="ot-in" style="--i:3"><defs><linearGradient id="otw-practice" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5DCAA5" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.02"/></linearGradient></defs><rect x="198.25" y="263.25" width="165.5" height="158.5" rx="8" fill="url(#otw-practice)" stroke="#5DCAA5" stroke-opacity="0.26" stroke-width=".5"/><rect x="198" y="273" width="2" height="139" rx="1" fill="#5DCAA5" fill-opacity=".55"/><text x="212" y="286.5" class="ot-tt">PRACTICE</text><text x="212" y="302" class="ot-td">record · edit</text><svg class="ot-art" x="212" y="315" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#5DCAA5" data-ose-tile-art="practice"></svg></g></a>
             <a href="modules/metronome.html" class="mk-press"><g class="ot-in" style="--i:4"><defs><linearGradient id="otw-metronome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#50C878" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.02"/></linearGradient></defs><rect x="16.25" y="438.25" width="165.5" height="158.5" rx="8" fill="url(#otw-metronome)" stroke="#50C878" stroke-opacity="0.26" stroke-width=".5"/><rect x="16" y="448" width="2" height="139" rx="1" fill="#50C878" fill-opacity=".55"/><text x="30" y="461.5" class="ot-tt">METRONOME</text><text x="30" y="477" class="ot-td">tap, BPM, subs</text><svg class="ot-art" x="30" y="490" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#50C878" data-ose-tile-art="metronome"></svg></g></a>
             <a href="modules/tuner.html" class="mk-press"><g class="ot-in" style="--i:5"><defs><linearGradient id="otw-tuner" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#85B7EB" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.02"/></linearGradient></defs><rect x="198.25" y="438.25" width="165.5" height="158.5" rx="8" fill="url(#otw-tuner)" stroke="#85B7EB" stroke-opacity="0.26" stroke-width=".5"/><rect x="198" y="448" width="2" height="139" rx="1" fill="#85B7EB" fill-opacity=".55"/><text x="212" y="461.5" class="ot-tt">TUNER</text><text x="212" y="477" class="ot-td">chromatic</text><svg class="ot-art" x="212" y="490" width="140" height="96" viewBox="0 0 156 96" preserveAspectRatio="none" style="color:#85B7EB" data-ose-tile-art="tuner"></svg></g></a>
@@ -253,7 +254,7 @@
 <section class="section">
   <div class="wrap">
     <div class="section-title reveal">
-      <span class="eyebrow" data-ose="homeGrid.eyebrow">Eight modules</span>
+      <span class="eyebrow" data-ose="homeGrid.eyebrow">Eight tiles</span>
       <h2 data-ose="homeGrid.title">Eight tools, one home grid.</h2>
       <div class="content" style="max-width: 720px; margin-top: 18px;" data-ose="homeGrid.body_html" data-ose-html></div>
     </div>
@@ -273,23 +274,49 @@
   </div>
 </section>
 
-<!-- ============== OUTHENTIC SCORES ============== -->
+<!-- ============== SCORES (new in 1.5) ============== -->
 <section class="section">
   <div class="wrap">
     <a class="hub-card reveal" href="scores.html">
       <div class="cols-2 feature-row">
         <div>
           <img class="app-icon app-icon--sm" src="assets/img/scores/scores-icon.svg" width="56" height="56" loading="lazy" alt="" />
-          <span class="eyebrow">Also from Outhentic · Windows</span>
-          <h2>Outhentic Scores.</h2>
-          <p>A free sheet-music reader for Windows, with the same design language as OSE. Library and setlists, pedal page turns, pen annotation, and the metronome, tuner and audio player built in.</p>
-          <span class="btn btn--ghost">See Outhentic Scores <span class="arrow">→</span></span>
+          <span class="eyebrow">New in OSE 1.5 · Android, iPhone &amp; iPad</span>
+          <h2>Scores. Your sheet music, in OSE.</h2>
+          <p>A library with setlists, collections and composers. Page turns by pedal or tap. Write on the music with pen, highlighter, text and dynamics. Practise with the metronome, tuner and your recordings, with the waveform right under the score.</p>
+          <span class="btn btn--ghost">See Scores <span class="arrow">→</span></span>
         </div>
-        <figure class="shot-frame">
-          <img src="assets/img/scores/reader-desktop.webp" width="1440" height="900" loading="lazy" alt="Outhentic Scores reader showing two pages of Beethoven’s Für Elise side by side." />
+        <figure class="shot-frame shot-frame--phone">
+          <img src="assets/img/scores/reader-practice-phone.webp" width="804" height="1748" loading="lazy" alt="Scores on a phone: Beethoven’s Für Elise open in the reader, with a recording’s waveform, loop and markers under the score." />
         </figure>
       </div>
     </a>
+  </div>
+</section>
+
+<!-- ============== CLOUD BACKUP ============== -->
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="cols-2 feature-row reveal">
+      <div class="content">
+        <span class="eyebrow">Cloud backup &amp; sync</span>
+        <h2>Your music, in your own cloud.</h2>
+        <p>Turn on cloud sync and OSE copies your scores, recordings, MIDI takes, presets and settings to <strong>your own</strong> Google Drive or OneDrive, and keeps your phones and tablets in step.</p>
+        <ul>
+          <li>Plain folders you can open yourself: Audio, MIDI, Scores, Instruments &amp; Presets, Settings.</li>
+          <li>Recordings are never stored twice.</li>
+          <li>Nothing passes through our servers. Off until you turn it on.</li>
+        </ul>
+        <p><a class="btn btn--ghost" href="help.html#faq-cloud">How cloud backup works <span class="arrow">→</span></a></p>
+      </div>
+      <dl class="spec-list">
+        <div class="spec-row"><dt>Services</dt><dd>Google Drive or OneDrive, your own account</dd></div>
+        <div class="spec-row"><dt>Folder</dt><dd>My Drive › OSE, or Apps › OSE</dd></div>
+        <div class="spec-row"><dt>Syncs</dt><dd>Scores, Audio, MIDI, My instruments, Settings</dd></div>
+        <div class="spec-row"><dt>When</dt><dd>In the background, on Wi-Fi only unless you choose otherwise</dd></div>
+        <div class="spec-row"><dt>Where to find it</dt><dd>Settings → Cloud sync (part of Pro)</dd></div>
+      </dl>
+    </div>
   </div>
 </section>
 
@@ -297,7 +324,7 @@
 <section class="section">
   <div class="wrap" style="text-align: center; max-width: 720px;">
     <h2>Carry it in your pocket.</h2>
-    <p class="lead" style="margin: 0 auto 32px;">No account needed. No data collection. Your music stays on your device.</p>
+    <p class="lead" style="margin: 0 auto 32px;">No account needed. Your music stays on your device, or in your own cloud if you choose.</p>
     <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
       <a class="store-badge" data-ose-href="hero.ctaPrimaryHref" href="#">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3c-.4.3-.6.7-.6 1.3v17c0 .5.2 1 .6 1.3l9.6-9.6L3.6 2.3z"/></svg>

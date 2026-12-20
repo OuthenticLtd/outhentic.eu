@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Help &amp; FAQ - Troubleshooting the Outhentic Sound Engine | OSE</title>
-<meta name="description" content="Common questions about OSE: is it a DAW, who it's for, input devices, monitor vs print, non-destructive editing, MIDI Learn, stylus support, bug reports - quick troubleshooting for the Outhentic Sound Engine." />
+<meta name="description" content="Common questions about OSE: is it a DAW, who it's for, input devices, monitor vs print, non-destructive editing, MIDI Learn, stylus support, Scores, cloud backup, Pro, notifications, bug reports - quick troubleshooting for the Outhentic Sound Engine." />
 <meta name="theme-color" content="#050507" />
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
 
@@ -92,7 +92,7 @@
     <hr class="divider"/>
 
     <h2 class="reveal" id="permissions">Permissions &amp; the microphone</h2>
-    <p class="reveal" style="max-width: 760px;">OSE only asks for a permission when a feature needs it, and everything is processed on your device - <strong>nothing you record or play is ever uploaded or shared</strong>, and there's no account or tracking. The <strong>microphone</strong> is used <strong>only</strong> to detect pitch in the Tuner and to record the audio you choose to capture; deny it and the rest of the app still works. For the full list - Bluetooth, media/storage, notifications and, on Android, the legacy location-for-Bluetooth-scan gate (Android&nbsp;11 and below only) - and the exact purpose of each, see the <a href="privacy.html" style="color: var(--accent-orange); text-decoration: underline;">Privacy Policy</a>.</p>
+    <p class="reveal" style="max-width: 760px;">OSE only asks for a permission when a feature needs it, and everything is processed on your device. <strong>Nothing you record or play is uploaded</strong> unless you turn on cloud backup, and then it goes only to your own Google Drive or OneDrive. There's no account. The <strong>microphone</strong> is used <strong>only</strong> to detect pitch in the Tuner and to record the audio you choose to capture; deny it and the rest of the app still works. For the full list - Bluetooth, media/storage, notifications and, on Android, the legacy location-for-Bluetooth-scan gate (Android&nbsp;11 and below only) - and the exact purpose of each, see the <a href="privacy.html" style="color: var(--accent-orange); text-decoration: underline;">Privacy Policy</a>.</p>
 
     <hr class="divider"/>
 
@@ -121,6 +121,14 @@
         <ol>
           <li>OSE recovers automatically through the platform's audio device callbacks; give it a couple of seconds.</li>
           <li>If it still doesn't reappear, unplug and replug the device. The picker re-populates on hotplug.</li>
+        </ol>
+      </div>
+      <div class="hub-card">
+        <h3>Cloud sync isn't updating</h3>
+        <ol>
+          <li>Open Settings &rarr; Cloud sync and check you're still connected. If it says to sign in again, do so with the same account.</li>
+          <li><strong>Wi-Fi only</strong> is on by default: on mobile data, background sync waits for Wi-Fi. Tap <strong>Sync now</strong> to run it straight away.</li>
+          <li>If OSE asks whether to delete many files everywhere, nothing has been deleted yet - check the list before you confirm.</li>
         </ol>
       </div>
       <div class="hub-card">

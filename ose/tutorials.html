@@ -63,7 +63,7 @@
     <div class="reveal" style="max-width:760px;margin-bottom:30px;">
       <span class="eyebrow eyebrow--grad">Hands-on · Every feature</span>
       <h1>How to use OSE.</h1>
-      <p class="lead">A working walkthrough of all eight tools. Each one sits next to the real app screen, exactly as it looks on your phone. Tap it, turn the knobs, play the keys, then follow the steps to do the thing you came for.</p>
+      <p class="lead">A working walkthrough of every module. Each one sits next to the real app screen, exactly as it looks on your phone. Tap it, turn the knobs, play the keys, then follow the steps to do the thing you came for.</p>
     </div>
   </div>
 </section>
@@ -75,6 +75,7 @@
       <span class="tut-modnav-chips">
         <a href="#t-play" data-tut-chip="play">Play</a>
         <a href="#t-audio" data-tut-chip="audio">Audio</a>
+        <a href="#t-scores" data-tut-chip="scores">Scores</a>
         <a href="#t-midi" data-tut-chip="midi">MIDI</a>
         <a href="#t-practice" data-tut-chip="practice">Practice</a>
         <a href="#t-metronome" data-tut-chip="metronome">Metronome</a>
@@ -719,6 +720,83 @@
     </div>
   </section>
 
+  <section class="tut-mod mc--scores" id="t-scores">
+    <div class="wrap">
+      <div class="tut-mod-head reveal">
+        <span class="tut-mod-kicker">Scores</span>
+        <h2>Sheet music, from import to the stage.</h2>
+        <p class="tut-mod-intro">New in OSE 1.5. Bring your scores in, build a setlist, mark up the music and practise with a recording under the page.</p>
+      </div>
+      <div class="tut-mod-grid">
+        <div class="tut-mod-stage">
+          <figure class="shot-frame shot-frame--phone">
+            <img src="assets/img/scores/library-phone.webp" width="804" height="1748" loading="lazy" alt="The Scores library on a phone with nine public-domain piano pieces shown as covers." />
+          </figure>
+          <p class="tut-mod-stagehint">App screenshot. Sheet music: public-domain editions from the <a href="https://www.mutopiaproject.org/" rel="noopener">Mutopia Project</a>.</p>
+        </div>
+        <div class="tut-mod-howtos">
+          <article class="tut-howto">
+            <h3>Add your scores</h3>
+            <ol>
+              <li>From the home grid tap the <strong>SCORES</strong> tile. (If you switched it to MIDI, change it back in <strong>Settings &rarr; Home tile</strong>.)</li>
+              <li>Tap the <strong>import</strong> button (the downward arrow) at the end of the button row.</li>
+              <li>Pick PDFs or images, or a forScore (<code>.4sb</code>, <code>.4sc</code>, <code>.4ss</code>) or MobileSheets (<code>.msb</code>) backup. Your scores appear in the library with their first page as the cover.</li>
+              <li>Want a blank page to write on? Start a new empty score: staff paper, piano or guitar staves, tab, lined or dot grid.</li>
+            </ol>
+          </article>
+          <article class="tut-howto">
+            <h3>Build a setlist and play through it</h3>
+            <ol>
+              <li>Open the <strong>Setlists</strong> tab and create a new setlist.</li>
+              <li>Add scores in the order you will play them, and drag to reorder.</li>
+              <li>Tap <strong>Start setlist</strong>. The reader opens the first score and moves through the setlist in order.</li>
+              <li>Back in the library, <strong>Resume</strong> takes you straight back to the score and page you last read.</li>
+            </ol>
+          </article>
+          <article class="tut-howto">
+            <h3>Turn pages with a pedal</h3>
+            <ol>
+              <li>Pair your page-turn pedal with the phone or tablet in the system's Bluetooth settings.</li>
+              <li>In the reader, open settings and choose <strong>Pedals and touch zones</strong>.</li>
+              <li>Teach Scores the pedal (or a key on a connected keyboard) for the next and previous page.</li>
+              <li>No pedal? Tap the right third of the page to go forward, the left third to go back.</li>
+            </ol>
+          </article>
+          <article class="tut-howto">
+            <h3>Write on the music</h3>
+            <ol>
+              <li>In the reader, tap the pencil. The annotation bar appears with <strong>Pen, Highlighter, Eraser, Lasso, Text, Dynamics</strong> and <strong>Marks</strong>.</li>
+              <li>Write with a stylus or a finger. Use the lasso to select marks, then move, resize, cut, copy or delete them.</li>
+              <li>Tap <strong>+</strong> for the full palette: dynamics, articulations, colours, sizes, stamps and layers. Drag while placing a dynamic or mark to size it.</li>
+              <li>Add the tools you use most to your <strong>favourites</strong> bar, then tap the tick to finish.</li>
+            </ol>
+          </article>
+          <article class="tut-howto">
+            <h3>Practise with a recording under the score</h3>
+            <ol>
+              <li>In the reader, open the practice tools and choose <strong>Record now</strong>. The Audio module opens, and your take is saved into the Audio library, linked to the score. Or choose <strong>From library</strong> to attach a take you already have.</li>
+              <li>The take's waveform appears under the score. Drag to scrub, set a loop around the hard bars, and drop markers.</li>
+              <li>Slow it down or change the key with speed and pitch.</li>
+              <li>Tap the waveform to open the take in the Audio editor. The playhead is shared, so you come back exactly where you were.</li>
+            </ol>
+            <p class="tut-howto-tip">The metronome and tuner open from the reader's bar too, right over the music.</p>
+          </article>
+          <article class="tut-howto">
+            <h3>Back up to your own cloud</h3>
+            <ol>
+              <li>Open <strong>Settings &rarr; Cloud sync</strong> and choose <strong>Google Drive</strong> or <strong>OneDrive</strong>.</li>
+              <li>Sign in with your own account on the provider's sign-in screen.</li>
+              <li>Under <strong>Libraries</strong>, choose what to sync: Scores, Audio recordings, MIDI, My instruments and Settings.</li>
+              <li>OSE copies everything to an <code>OSE</code> folder in your storage and keeps it up to date in the background. <strong>Wi-Fi only</strong> is on by default; tap <strong>Sync now</strong> any time.</li>
+              <li>On your other phone or tablet, connect the same account and your libraries come across.</li>
+            </ol>
+            <p class="tut-howto-tip">Cloud sync is part of Pro. To stop, tap <strong>Disconnect</strong>: your files stay on your device and in your cloud storage.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="tut-mod mc--midi" id="t-midi">
     <div class="wrap">
       <div class="tut-mod-head reveal">
@@ -802,7 +880,7 @@
           <p class="tut-mod-stagehint">Live mockup. <strong>Tap a take, scrub the preview, open the chrome bar.</strong></p>
         </div>
         <div class="tut-mod-howtos">
-          <article class="tut-howto"><h3>Open a take into the Piano Roll</h3><ol><li>From the home grid tap the MIDI tile. The module opens on the Library: a mini visualiser card up top, the LibraryChromeBar, and the take gallery grouped by folder.</li><li>Find the take you want in the gallery. Tap its row's play glyph first if you want to hear it before editing.</li><li>Tap the EDIT pill in the top-left corner of the mini visualiser, or tap anywhere on the visualiser canvas. The module flips to the fullscreen Piano Roll Editor with that take loaded.</li><li>You land on the note canvas: lane stripes behind the notes, octave labels (C4, C5) down the left edge, the centred playhead, and the tools strip below.</li></ol><p class="tut-howto-tip">The Library remembers its scroll position. Edit a take, tap back, and the list returns exactly where you left it.</p></article>
+          <article class="tut-howto"><h3>Open a take into the Piano Roll</h3><ol><li>From the home grid tap the MIDI tile. (On OSE 1.5 Scores has that spot by default: choose MIDI in <strong>Settings &rarr; Home tile</strong>.) The module opens on the Library: a mini visualiser card up top, the LibraryChromeBar, and the take gallery grouped by folder.</li><li>Find the take you want in the gallery. Tap its row's play glyph first if you want to hear it before editing.</li><li>Tap the EDIT pill in the top-left corner of the mini visualiser, or tap anywhere on the visualiser canvas. The module flips to the fullscreen Piano Roll Editor with that take loaded.</li><li>You land on the note canvas: lane stripes behind the notes, octave labels (C4, C5) down the left edge, the centred playhead, and the tools strip below.</li></ol><p class="tut-howto-tip">The Library remembers its scroll position. Edit a take, tap back, and the list returns exactly where you left it.</p></article>
           
           <article class="tut-howto"><h3>Draw, select and edit notes</h3><ol><li>Open the EDIT fold (the leftmost icon-only tab at the bottom). It carries twelve verbs in two rows: Draw, Lasso, Cut, Copy, Paste, Delete then Quant, Q End, Legato, Fold, Undo, Redo.</li><li>Tap Draw, then drag on an empty lane to paint a note; its length follows the grid. With Draw off, drag a note body to move it or drag its right edge to resize.</li><li>Tap Lasso, then drag a rectangle over notes to select them. Use Cut, Copy and Paste on the selection; Paste drops at the playhead. Tap Delete to remove selected notes (it turns red when a selection exists).</li><li>Tap Quant to snap selected note starts to the grid; Q End snaps note ends; Legato extends each note to the start of the next note on its pitch.</li><li>Tap Fold to collapse the canvas to only the pitch rows that carry notes, so a sparse part fills the screen. Tap it again to restore the full keyboard range.</li></ol><svg viewBox="0 0 360 150" width="360" height="150" role="img" aria-label="EDIT fold verb strip"><rect x="0" y="0" width="360" height="150" rx="14" fill="#16121d"/><g font-family="Inter,system-ui,sans-serif" font-size="10" fill="#cfc4e8"><rect x="14" y="16" width="332" height="50" rx="10" fill="#1f1828" stroke="#332a40"/><g text-anchor="middle"><rect x="22" y="24" width="48" height="34" rx="8" fill="#2a2036" stroke="#B18BFF"/><text x="46" y="45" fill="#B18BFF">Draw</text><rect x="76" y="24" width="48" height="34" rx="8" fill="#221a2e"/><text x="100" y="45">Lasso</text><rect x="130" y="24" width="40" height="34" rx="8" fill="#221a2e"/><text x="150" y="45">Cut</text><rect x="176" y="24" width="46" height="34" rx="8" fill="#221a2e"/><text x="199" y="45">Copy</text><rect x="228" y="24" width="50" height="34" rx="8" fill="#221a2e"/><text x="253" y="45">Paste</text><rect x="284" y="24" width="54" height="34" rx="8" fill="#221a2e"/><text x="311" y="45" fill="#EF4B4B">Delete</text></g><rect x="14" y="78" width="332" height="50" rx="10" fill="#1f1828" stroke="#332a40"/><g text-anchor="middle"><rect x="22" y="86" width="48" height="34" rx="8" fill="#221a2e"/><text x="46" y="107">Quant</text><rect x="76" y="86" width="48" height="34" rx="8" fill="#221a2e"/><text x="100" y="107">Q End</text><rect x="130" y="86" width="54" height="34" rx="8" fill="#221a2e"/><text x="157" y="107">Legato</text><rect x="190" y="86" width="48" height="34" rx="8" fill="#221a2e"/><text x="214" y="107">Fold</text><rect x="244" y="86" width="46" height="34" rx="8" fill="#221a2e"/><text x="267" y="107">Undo</text><rect x="296" y="86" width="42" height="34" rx="8" fill="#221a2e"/><text x="317" y="107">Redo</text></g><text x="14" y="142" font-size="9" fill="#6f6488">EDIT fold - twelve verbs, two rows of six</text></g></svg></article>
           

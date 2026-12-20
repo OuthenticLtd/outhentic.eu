@@ -3,26 +3,26 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Outhentic Scores - Free sheet-music reader for Windows | OSE</title>
-<meta name="description" content="Outhentic Scores is a free sheet-music reader for Windows, with Linux to follow. Library and setlists, full-screen reading with pedal page turns, pen annotation, a built-in metronome, tuner and audio player. No account, no ads, no tracking." />
+<title>Scores - Sheet music in OSE for Android, iPhone &amp; iPad | OSE</title>
+<meta name="description" content="Scores is the sheet-music module in OSE for Android, iPhone and iPad: a library with setlists, page turns by pedal or tap, pen annotation, forScore and MobileSheets import, and the metronome, tuner and your recordings under the score. Desktop companion for Windows and Linux coming soon." />
 <meta name="theme-color" content="#050507" />
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
 <meta name="author" content="Outhentic Ltd." />
-<meta name="keywords" content="Outhentic Scores, sheet music reader, sheet music app Windows, PDF score reader, setlist app, page turn pedal, annotate sheet music, forScore alternative Windows, MobileSheets import, OSE" />
+<meta name="keywords" content="OSE Scores, sheet music app, sheet music reader Android, sheet music iPad, PDF score reader, setlist app, page turn pedal, annotate sheet music, forScore import, MobileSheets import, OSE" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Outhentic Sound Engine" />
 <meta property="og:locale" content="en_US" />
-<meta property="og:title" content="Outhentic Scores - Sheet-music reader for Windows" />
-<meta property="og:description" content="A free sheet-music reader for Windows: library, setlists, pedal page turns, pen annotation, metronome, tuner and audio player. No account, no ads, no tracking." />
+<meta property="og:title" content="Scores - Sheet music in OSE" />
+<meta property="og:description" content="Sheet music in OSE for Android, iPhone and iPad: library and setlists, page turns, pen annotation, and the metronome, tuner and your recordings under the score." />
 <meta property="og:url" content="https://outhentic.eu/ose/scores.html" />
 <meta property="og:image" content="https://outhentic.eu/ose/assets/img/ose-og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Outhentic Sound Engine logo" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Outhentic Scores - Sheet-music reader for Windows" />
-<meta name="twitter:description" content="A free sheet-music reader for Windows: library, setlists, pedal page turns, pen annotation, metronome, tuner and audio player." />
+<meta name="twitter:title" content="Scores - Sheet music in OSE" />
+<meta name="twitter:description" content="Sheet music in OSE for Android, iPhone and iPad: library and setlists, page turns, pen annotation and practice tools." />
 <meta name="twitter:image" content="https://outhentic.eu/ose/assets/img/ose-og.png" />
 
 <link rel="canonical" href="https://outhentic.eu/ose/scores.html" />
@@ -35,19 +35,21 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://outhentic.eu/ose/scores.html#app",
-      "name": "Outhentic Scores",
-      "operatingSystem": "Windows",
+      "name": "OSE Scores",
+      "operatingSystem": "Android, iOS, iPadOS",
       "applicationCategory": "MultimediaApplication",
-      "description": "A sheet-music reader for Windows: library, setlists, full-screen reading with pedal page turns, pen annotation, page preparation, and a built-in metronome, tuner and audio player.",
+      "description": "The sheet-music module of OSE - Music App for Android, iPhone and iPad: library, setlists, page turns by pedal or tap, pen annotation, page preparation, and the metronome, tuner and recordings under the score.",
+      "isPartOf": { "@id": "https://outhentic.eu/ose/#app" },
+      "sameAs": [ "https://play.google.com/store/apps/details?id=com.outhentic.ose", "https://apps.apple.com/app/id6793905449" ],
       "url": "https://outhentic.eu/ose/scores.html",
-      "screenshot": "https://outhentic.eu/ose/assets/img/scores/library-desktop.webp",
+      "screenshot": "https://outhentic.eu/ose/assets/img/scores/library-phone.webp",
       "publisher": { "@type": "Organization", "name": "Outhentic Ltd.", "url": "https://outhentic.eu/ose/" }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "OSE", "item": "https://outhentic.eu/ose/" },
-        { "@type": "ListItem", "position": 2, "name": "Outhentic Scores", "item": "https://outhentic.eu/ose/scores.html" }
+        { "@type": "ListItem", "position": 2, "name": "Scores", "item": "https://outhentic.eu/ose/scores.html" }
       ]
     }
   ]
@@ -80,40 +82,38 @@
         <!-- The icon's own motion (systems scrolling past the reading band, as on the OSE tile); static under reduced motion. -->
         <picture>
           <source srcset="assets/img/scores/scores-icon.svg" media="(prefers-reduced-motion: reduce)" />
-          <img class="app-icon" src="assets/img/scores/scores-icon-animated.svg" width="72" height="72" alt="Outhentic Scores icon" />
+          <img class="app-icon" src="assets/img/scores/scores-icon-animated.svg" width="72" height="72" alt="Scores icon" />
         </picture>
-        <span class="eyebrow eyebrow--grad">Outhentic Scores · Windows &amp; Linux</span>
+        <span class="eyebrow eyebrow--grad">New in OSE 1.5 · Android, iPhone &amp; iPad</span>
         <h1>
-          <span>Outhentic</span>
-          <span class="grad-word">Scores.</span>
+          <span>Scores.</span>
+          <span class="grad-word">Sheet music that plays along.</span>
         </h1>
-        <p class="lead">A free sheet-music reader for Windows. Library and setlists, full-screen reading with pedal page turns, pen annotation, and a metronome, tuner and audio player built in. The desktop companion to OSE.</p>
-        <div class="hero-cta" id="download">
-          <!-- TODO: Microsoft Store listing not live yet. When it is, set href to the
-               Store URL, drop store-badge--soon and aria-disabled, and change the
-               pre-label to "Get it from". -->
-          <a class="store-badge store-badge--soon" aria-disabled="true">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg>
+        <p class="lead">Scores is the sheet-music module in OSE, on Android phones and tablets, iPhone and iPad. Keep your library and setlists in one place, turn pages with a pedal or a tap, write on the music, and practise with the metronome, tuner and your own recordings right under the score.</p>
+        <div class="hero-cta">
+          <a class="store-badge" data-ose-href="hero.ctaPrimaryHref" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3c-.4.3-.6.7-.6 1.3v17c0 .5.2 1 .6 1.3l9.6-9.6L3.6 2.3z"/></svg>
             <span class="store-line">
-              <span class="store-pre">Coming soon</span>
-              <strong>Get it from Microsoft</strong>
+              <span class="store-pre" data-ose="hero.ctaPrimaryPre">Get it on</span>
+              <strong data-ose="hero.ctaPrimaryLabel">Google Play</strong>
             </span>
           </a>
-          <!-- TODO: zip download not published yet; when it is, set href, drop store-badge--soon and aria-disabled, pre-label "Download". -->
-          <a class="store-badge store-badge--soon" aria-disabled="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
+          <!-- Apple App Store badge (live). Href/label come from hero.ctaApple* in ose-content.js. -->
+          <a class="store-badge" data-ose-href="hero.ctaAppleHref" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
             <span class="store-line">
-              <span class="store-pre">Coming soon</span>
-              <strong>Windows zip, portable</strong>
+              <span class="store-pre" data-ose="hero.ctaApplePre">Download on the</span>
+              <strong data-ose="hero.ctaAppleLabel">App Store</strong>
             </span>
           </a>
+          <a class="btn btn--ghost" href="modules/scores.html"><span>Read the manual page</span> <span class="arrow">→</span></a>
         </div>
-        <p style="margin: 18px 0 0;"><small>Linux: coming soon.</small></p>
+        <p style="margin: 18px 0 0;"><small>Scores is part of the free OSE app. Desktop companion for Windows and Linux: <a href="#desktop">coming soon</a>.</small></p>
       </div>
 
       <div class="reveal">
-        <figure class="shot-frame">
-          <img src="assets/img/scores/reader-desktop.webp" width="1440" height="900" alt="Outhentic Scores reader showing two pages of Beethoven’s Für Elise side by side, with the page counter and tools in narrow side bars." />
+        <figure class="shot-frame shot-frame--phone">
+          <img src="assets/img/scores/library-phone.webp" width="804" height="1748" alt="The Scores library on a phone: nine public-domain piano pieces with their first pages as covers, the Scores, Setlists, Collections and Composers tabs, and the Resume button." />
         </figure>
       </div>
     </div>
@@ -125,11 +125,11 @@
   <div class="wrap">
     <div class="section-title reveal">
       <span class="eyebrow">Why Scores</span>
-      <h2>Read, mark up, practise. One window.</h2>
+      <h2>Read, mark up, practise. One app.</h2>
     </div>
     <div class="content reveal" style="max-width: 780px;">
-      <p>Most players end up with a PDF reader for the music, a separate metronome, a tuner on the phone and a folder of practice recordings. Outhentic Scores puts them in one place, and keeps the music in front of you while you use them.</p>
-      <p>There is no account to create, no ads and no tracking. Your scores stay on your computer. If you want them on another device, you can sync through your own cloud storage.</p>
+      <p>Most players end up with a PDF reader for the music, a separate metronome, a tuner app and a folder of practice recordings. Scores puts them together inside OSE, and keeps the music in front of you while you use them.</p>
+      <p>There is no account to create and no ads. Your scores stay on your device. If you want them on your other phones and tablets, turn on cloud sync with your own Google Drive or OneDrive.</p>
     </div>
   </div>
 </section>
@@ -141,85 +141,76 @@
       <a href="#library">Library</a>
       <a href="#reading">Reading</a>
       <a href="#annotation">Annotation</a>
-      <a href="#practice">Practice tools</a>
+      <a href="#practice">Practice</a>
       <a href="#pages">Page preparation</a>
-      <a href="#import">Import &amp; sync</a>
-      <a href="#licences">Licences</a>
+      <a href="#import">Import &amp; backup</a>
+      <a href="#desktop">Desktop</a>
     </nav>
 
     <section id="library" class="cols-2 feature-row reveal" aria-labelledby="h-library">
       <div>
         <span class="eyebrow">Library</span>
         <h2 id="h-library">Every score, easy to find.</h2>
-        <p>Your scores sit in one sortable library, with quick filters for favourites and recently opened scores. Group them into setlists for a concert or into collections for a book or a teacher.</p>
-        <p>Search covers titles, composers and keys, and also the text inside your PDFs. Scanned pages are read with OCR, so a search for a tempo marking or a lyric line finds the page it is on.</p>
+        <p>Your scores sit in one library, as a list or as covers, with quick buttons for search, favourites and recently opened scores. Sort by title, newest or last opened.</p>
+        <p>Group scores into <strong>setlists</strong> for a concert, or into <strong>collections</strong> for a book or a teacher. Browse by <strong>composer</strong>. <strong>Resume</strong> takes you straight back to the page you last read.</p>
       </div>
-      <figure class="shot-frame">
-        <img src="assets/img/scores/library-desktop.webp" width="1440" height="900" loading="lazy" alt="The Outhentic Scores library in cover view: nine piano pieces by Debussy, Satie, Beethoven, Bach, Chopin and Burgmüller with their first pages as covers, two marked as favourites, a search box, and sections for Scores, Setlists, Collections and Composers." />
+      <figure class="shot-frame shot-frame--phone">
+        <img src="assets/img/scores/setlist-phone.webp" width="804" height="1748" loading="lazy" alt="A setlist called Sunday recital in the Scores library on a phone, with five numbered public-domain pieces." />
       </figure>
     </section>
 
     <hr class="divider"/>
 
-    <section id="reading" class="cols-2 feature-row feature-row--flip reveal" aria-labelledby="h-reading">
-      <div class="content">
+    <section id="reading" class="reveal" aria-labelledby="h-reading">
+      <div class="content" style="max-width: 780px;">
         <span class="eyebrow">Reading</span>
         <h2 id="h-reading">Full screen, hands free.</h2>
-        <p>The reader shows one page, or two side by side, and keeps the controls in narrow bars at the edges. Start a setlist to play through its scores in order.</p>
+        <p>The reader shows one page, or two side by side on a wide screen, and keeps the controls out of the way. Start a setlist to play through its scores in order.</p>
         <ul>
-          <li><strong>Page turns:</strong> slide, page curl, fade, or none.</li>
-          <li><strong>Pedals and keys:</strong> Bluetooth page-turn pedals and the keyboard both work.</li>
-          <li><strong>Tap to turn:</strong> on a touch screen, tap the page to turn it.</li>
+          <li><strong>Pedals and keys:</strong> teach Scores your page-turn pedal, or a key on a connected keyboard.</li>
+          <li><strong>Tap to turn:</strong> tap the left or right third of the page.</li>
+          <li><strong>Your way:</strong> slide, page curl, fade or no animation; half-page turns; night mode; and a lock for performances.</li>
         </ul>
       </div>
-      <figure class="shot-frame">
-        <img src="assets/img/scores/setlist-desktop.webp" width="1440" height="900" loading="lazy" alt="A setlist called Sunday recital with five numbered scores, from Bach’s Prelude BWV 997 to Satie’s Gymnopédie No. 1, and a Start setlist button." />
-      </figure>
     </section>
 
     <hr class="divider"/>
 
-    <section id="annotation" class="reveal" aria-labelledby="h-annotation">
-      <span class="eyebrow">Annotation</span>
-      <h2 id="h-annotation">Write on the music.</h2>
-      <p style="max-width: 720px;">Mark fingerings, breaths and cuts the way you would in pencil, with a pen, a finger or a mouse.</p>
-      <figure class="shot-frame" style="margin-top: 24px;">
-        <img src="assets/img/scores/annotation-desktop.webp" width="1440" height="900" loading="lazy" alt="Satie’s Gymnopédie No. 1 with markings: blue fingering numbers, a red circle around a forte, a breath mark, a highlighted bar and an mp dynamic stamp." />
-      </figure>
-      <div class="cols-3" style="margin-top: 24px;">
-        <div class="hub-card"><h3>Pen and touch</h3><p>Draw with a Windows pen or graphics tablet, or with a finger on a touch screen.</p></div>
-        <div class="hub-card"><h3>Layers</h3><p>Keep markings on separate layers, for example one for your teacher's notes and one for your own.</p></div>
-        <div class="hub-card"><h3>Stamps and text</h3><p>Place dynamics, articulations and other common symbols as stamps, and add typed text where handwriting would be hard to read.</p></div>
+    <section id="annotation" class="cols-2 feature-row feature-row--flip reveal" aria-labelledby="h-annotation">
+      <div>
+        <span class="eyebrow">Annotation</span>
+        <h2 id="h-annotation">Write on the music.</h2>
+        <p>Mark fingerings, breaths and cuts the way you would in pencil, with a stylus or a finger.</p>
+        <ul>
+          <li><strong>Pen, highlighter, eraser, lasso and text.</strong> Text is an object: tap to select it, tap again to type.</li>
+          <li><strong>Dynamics and marks</strong> from the + palette. Drag as you place one to set its size.</li>
+          <li><strong>Favourites:</strong> add the tools and marks you use most to your own bar.</li>
+          <li>Colours, sizes, shapes, custom image stamps, layers, and earlier versions of your markings.</li>
+        </ul>
       </div>
+      <figure class="shot-frame shot-frame--tablet">
+        <img src="assets/img/scores/reader-annotate-tablet.webp" width="1032" height="1376" loading="lazy" alt="Scores on an iPad-size tablet: Beethoven’s Für Elise with a pen slur, a red circle and highlighted bars, and the annotation tools along the bottom." />
+      </figure>
     </section>
 
     <hr class="divider"/>
 
     <section id="practice" class="cols-2 feature-row reveal" aria-labelledby="h-practice">
       <div class="content">
-        <span class="eyebrow">Practice tools, built in</span>
+        <span class="eyebrow">Practice</span>
         <h2 id="h-practice">Practise without leaving the page.</h2>
-        <p>The practice tools open as panels over the score, so you never lose your place. They are the same tools as in OSE.</p>
+        <p>The practice tools are OSE's own, and they open over the score so you never lose your place.</p>
         <ul>
-          <li><strong>Metronome:</strong> tempo, time signature, accents, tap tempo and presets. A score can start the metronome at its own tempo when it opens.</li>
-          <li><strong>Tuner:</strong> chromatic, with an adjustable reference pitch, a reference tone and sensitivity settings.</li>
-          <li><strong>Audio player:</strong> play a recording alongside the score, change tempo and pitch independently, loop a passage, and record yourself.</li>
+          <li><strong>Metronome and Tuner</strong> open from the reader's bar.</li>
+          <li><strong>Record now</strong> opens the Audio module and saves the take into your Audio library, linked to the score.</li>
+          <li><strong>A waveform under the score:</strong> scrub, loop a passage, drop markers, change speed and pitch.</li>
+          <li><strong>Tap the waveform</strong> to open the take in the Audio editor. The playhead is shared, so you come back exactly where you were.</li>
         </ul>
       </div>
-      <figure class="shot-frame">
-        <img src="assets/img/scores/metronome-desktop.webp" width="1440" height="900" loading="lazy" alt="The metronome panel open over Debussy’s Clair de lune, set to 96 BPM in 9/8, with beat accents, tempo controls and a Start button." />
+      <figure class="shot-frame shot-frame--phone">
+        <img src="assets/img/scores/reader-practice-phone.webp" width="804" height="1748" loading="lazy" alt="Scores on a phone with a recording’s waveform, loop and markers under the score." />
       </figure>
     </section>
-
-    <div class="cols-2 feature-row feature-row--flip reveal" style="margin-top: 48px;">
-      <div>
-        <h3>Works on tablets too</h3>
-        <p>On a Windows tablet in portrait the reader fills the screen and the tools move to a bar at the bottom. The tuner can stay on while you read, with the note shown in the tools bar.</p>
-      </div>
-      <figure class="shot-frame shot-frame--tablet">
-        <img src="assets/img/scores/tuner-tablet.webp" width="800" height="1280" loading="lazy" alt="Outhentic Scores in portrait on a tablet, with the practice panel showing the tuner reading A at 441.2 Hz over Bach’s Prelude BWV 997." />
-      </figure>
-    </div>
 
     <hr class="divider"/>
 
@@ -227,9 +218,10 @@
       <span class="eyebrow">Page preparation</span>
       <h2 id="h-pages">Fix the PDF before the rehearsal.</h2>
       <dl class="spec-list">
-        <div class="spec-row"><dt>Crop and rotate</dt><dd>Trim scanner margins and straighten pages that came in sideways.</dd></div>
-        <div class="spec-row"><dt>Reorder</dt><dd>Move pages into performance order, for example to write out repeats and avoid page flips back.</dd></div>
+        <div class="spec-row"><dt>Crop and straighten</dt><dd>Trim scanner margins, straighten a crooked scan, flatten a phone photo of a page, or rotate it.</dd></div>
+        <div class="spec-row"><dt>Organise pages</dt><dd>Move pages into performance order, for example to write out repeats and avoid turning back.</dd></div>
         <div class="spec-row"><dt>Add pages</dt><dd>Insert a blank page or a page of empty staves for notes, cadenzas or exercises.</dd></div>
+        <div class="spec-row"><dt>New score</dt><dd>Start from staff paper, piano or guitar staves, guitar tab, lined or dot-grid pages.</dd></div>
         <div class="spec-row"><dt>Export</dt><dd>Save a PDF with your annotations included, to print or to send to someone else.</dd></div>
       </dl>
     </section>
@@ -237,40 +229,57 @@
     <hr class="divider"/>
 
     <section id="import" class="reveal" aria-labelledby="h-import">
-      <span class="eyebrow">Import &amp; sync</span>
+      <span class="eyebrow">Import &amp; backup</span>
       <h2 id="h-import">Bring your library with you.</h2>
       <div class="cols-2" style="margin-top: 24px;">
         <div class="hub-card">
           <h3>Import from other apps</h3>
-          <p>Moving from another reader? Import a forScore library (<code>.4sb</code>) or a MobileSheets library instead of adding every score again by hand.</p>
+          <p>Add PDFs and images, or move over from another reader: Scores imports a forScore backup, score or setlist (<code>.4sb</code>, <code>.4sc</code>, <code>.4ss</code>) and a MobileSheets backup (<code>.msb</code>).</p>
         </div>
         <div class="hub-card">
-          <h3>Optional cloud sync</h3>
-          <p>Sync your library with your own OneDrive or Google Drive. There is no Outhentic server in between: files go directly from your computer to your cloud storage. Details are in <a href="privacy.html" style="color: var(--accent-orange);">section 18 of the privacy policy</a>.</p>
+          <h3>Cloud backup and sync</h3>
+          <p>Keep your scores, annotations and setlists on all your devices through your own Google Drive or OneDrive. There is no Outhentic server in between. Details are in <a href="privacy.html" style="color: var(--accent-orange);">section 18 of the privacy policy</a>.</p>
         </div>
       </div>
       <div class="callout callout--blue">
-        <h4>Privacy</h4>
-        <p>No account, no ads, no tracking. Outhentic Scores does not send your scores, annotations or usage data to us.</p>
+        <h4>Free, with Pro extras</h4>
+        <p>Scores is part of the free OSE app. The practice extras follow the same rules as OSE's standalone Metronome, Tuner and Audio editor: what is Pro there is Pro here too. PDF export and cloud sync are part of Pro, a one-time purchase you can try free for 3 days. See <a href="help.html#faq-pro" style="color: var(--accent-orange);">what Pro adds</a>.</p>
       </div>
     </section>
 
     <hr class="divider"/>
 
-    <section id="licences" class="reveal" aria-labelledby="h-licences">
-      <span class="eyebrow">Licences &amp; open source</span>
-      <h2 id="h-licences">Built on open source.</h2>
-      <div class="content" style="max-width: 780px;">
-        <p>Outhentic Scores uses Qt, which is licensed under the LGPL, together with other open-source components. The zip download keeps the LGPL libraries as separate files, so you can replace them with your own builds.</p>
-        <!-- TODO: point this at the published third-party licences text. -->
-        <p>Every licence and notice ships with the app: <strong>Settings → About and licenses → Third-party licenses</strong>.</p>
+    <section id="desktop" class="cols-2 feature-row feature-row--flip reveal" aria-labelledby="h-desktop">
+      <div>
+        <span class="eyebrow">Coming soon · Windows &amp; Linux</span>
+        <h2 id="h-desktop">OSE Scores for the desktop.</h2>
+        <p>A desktop companion for Windows and Linux is on the way, with the same library, reader, annotation and practice tools, made for a large screen, a mouse or a pen tablet. It is built to sync with OSE on your phone and tablet through your own cloud storage.</p>
+        <div class="hero-cta" style="margin-top: 18px;">
+          <a class="store-badge store-badge--soon" aria-disabled="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg>
+            <span class="store-line">
+              <span class="store-pre">Coming soon</span>
+              <strong>Windows</strong>
+            </span>
+          </a>
+          <a class="store-badge store-badge--soon" aria-disabled="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
+            <span class="store-line">
+              <span class="store-pre">Coming soon</span>
+              <strong>Linux</strong>
+            </span>
+          </a>
+        </div>
       </div>
+      <figure class="shot-frame">
+        <img src="assets/img/scores/reader-desktop.webp" width="1440" height="900" loading="lazy" alt="The OSE Scores desktop companion (pre-release) showing two pages of Beethoven’s Für Elise side by side." />
+      </figure>
     </section>
 
     <hr class="divider"/>
     <div class="cols-3 reveal" style="margin-top: 36px;">
+      <a class="hub-card" href="modules/scores.html"><h3>Scores manual →</h3><p>Every button and setting, explained.</p></a>
       <a class="hub-card" href="privacy.html"><h3>Privacy policy →</h3><p>What stays on your device, and how sync works.</p></a>
-      <a class="hub-card" href="terms.html"><h3>Terms of use →</h3><p>The rules for using our apps.</p></a>
       <a class="hub-card" href="help.html"><h3>Help &amp; FAQ →</h3><p>Questions and how to reach us.</p></a>
     </div>
     <p style="margin: 28px 0 0;"><small>Sheet music in screenshots: public-domain editions from the <a href="https://www.mutopiaproject.org/" rel="noopener">Mutopia Project</a>.</small></p>
@@ -281,26 +290,24 @@
 <section class="section section--alt">
   <div class="wrap" style="text-align: center; max-width: 720px;">
     <h2>Put it on the stand.</h2>
-    <p class="lead" style="margin: 0 auto 32px;">No account needed. No data collection. Your music stays on your computer.</p>
+    <p class="lead" style="margin: 0 auto 32px;">No account needed. Your music stays on your device, or in your own cloud if you choose.</p>
     <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
-      <!-- TODO: Microsoft Store listing not live yet (see hero badge). -->
-      <a class="store-badge store-badge--soon" aria-disabled="true">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg>
-        <span class="store-line">
-          <span class="store-pre">Coming soon</span>
-          <strong>Get it from Microsoft</strong>
-        </span>
-      </a>
-      <!-- TODO: zip download not published yet; when it is, set href, drop store-badge--soon and aria-disabled, pre-label "Download". -->
-      <a class="store-badge store-badge--soon" aria-disabled="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
-        <span class="store-line">
-          <span class="store-pre">Coming soon</span>
-          <strong>Windows zip, portable</strong>
-        </span>
-      </a>
+      <a class="store-badge" data-ose-href="hero.ctaPrimaryHref" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3c-.4.3-.6.7-.6 1.3v17c0 .5.2 1 .6 1.3l9.6-9.6L3.6 2.3z"/></svg>
+            <span class="store-line">
+              <span class="store-pre" data-ose="hero.ctaPrimaryPre">Get it on</span>
+              <strong data-ose="hero.ctaPrimaryLabel">Google Play</strong>
+            </span>
+          </a>
+          <!-- Apple App Store badge (live). Href/label come from hero.ctaApple* in ose-content.js. -->
+          <a class="store-badge" data-ose-href="hero.ctaAppleHref" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+            <span class="store-line">
+              <span class="store-pre" data-ose="hero.ctaApplePre">Download on the</span>
+              <strong data-ose="hero.ctaAppleLabel">App Store</strong>
+            </span>
+          </a>
     </div>
-    <p style="margin: 18px 0 0;"><small>Linux: coming soon.</small></p>
   </div>
 </section>
 
