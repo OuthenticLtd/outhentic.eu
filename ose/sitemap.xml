@@ -109,13 +109,13 @@
   <!-- Legal. Indexed but low priority. -->
   <url>
     <loc>https://outhentic.eu/ose/privacy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
   <url>
     <loc>https://outhentic.eu/ose/terms.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://outhentic.eu/ose/legal-notice.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>
@@ -139,7 +139,7 @@
   </url>
   <url>
     <loc>https://outhentic.eu/ose/delete.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>

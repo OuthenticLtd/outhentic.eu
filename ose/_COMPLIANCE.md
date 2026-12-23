@@ -1,5 +1,8 @@
 # OSE - Legal & Compliance Checklist
 
+> **OUTDATED (kept as history, not published).** Written in May 2026, before ad measurement, the trial check, push messages and
+> cloud sync. "No data collected" and "no INTERNET permission" are no longer true. What the app does today is in `privacy.html`.
+
 **Scope:** the OSE app (Outhentic Sound Engine) on **Android and iOS**, and the website `outhentic.eu/ose`.
 
 > Note: the checklists below were written for the Google Play launch and remain Android/Play-specific.
